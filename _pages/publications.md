@@ -86,10 +86,10 @@ author_profile: true
   <div class="pub-item">
     <div class="pub-cite">
       <p>
-        13. <b>Rebholz, T. R.</b>, Uphoff, M., Bernges, C. H. R., & Scholten, F. (in press). Individualized algorithmic advice as a strategic signal on competitive markets. <i>Journal of Economic Psychology</i> [arXiv preprint: <a href='https://doi.org/10.48550/arXiv.2511.09454' target="_blank">https://doi.org/10.48550/arXiv.2511.09454</a>]
+        13. <b>Rebholz, T. R.</b>, Uphoff, M., Bernges, C. H. R., & Scholten, F. (2027). Individualized algorithmic advice as a strategic signal on competitive markets. <i>Journal of Economic Psychology</i>, 118, 102956. <a href='https://doi.org/10.1016/j.joep.2026.102956' target="_blank">https://doi.org/10.1016/j.joep.2026.102956</a>
       </p>
       <div class="pub-links">
-        <a href="https://arxiv.org/pdf/2511.09454"><button>Download award-winning preprint as pdf</button></a>
+        <a href="https://www.sciencedirect.com/science/article/pii/S0167487026000802/pdfft?md5=53f0ce6ab6a75822cbc32bcc6c5897a5&pid=1-s2.0-S0167487026000802-main.pdf"><button>Download award-winning article as pdf</button></a>
       </div>
     </div>
     <div class="pub-image">
