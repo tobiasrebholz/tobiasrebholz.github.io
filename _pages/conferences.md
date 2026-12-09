@@ -374,6 +374,17 @@ author_profile: true
   <div class="pub-item no-image">
     <div class="pub-cite">
       <p>
+        17. <b>Rebholz, T. R.</b>, Zhang, C., & Soll, J. B. (2026, November). <i>Strategic AI advice taking in organizations</i> [Poster]. Annual Meeting of the Society for Judgment and Decision Making (SJDM). San Diego, CA, USA.
+      </p>
+      <div class="pub-links">
+        <a href="https://sjdm.org/presentations/2026-Poster-Rebholz-Tobias_R.-disconfirmatory-AI-persistence.pdf"><button>Download poster as pdf</button></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="pub-item no-image">
+    <div class="pub-cite">
+      <p>
         16. <b>Rebholz, T. R.</b>, Uphoff, M., Bernges, C. H. R., & Scholten, F. (2026, July). <i>Strategic algorithmic advice taking</i> [Flash Talk]. Annual Meeting of the Cognitive Science Society (CogSci). Rio de Janeiro, Brazil (Online).
       </p>
     </div>
