@@ -186,7 +186,7 @@ author_profile: true
         5. Buttliere, B., Arvanitis, A., Białek, M., Choshen-Hillel, S., Davidai, S., Gilovich, T., ... <b>Rebholz, T. R.</b>, ... Weick, M. (2024). Kahneman in quotes and reflections. <i>Psychological Inquiry</i>, <i>35</i>(1), 3–10. <a href='https://doi.org/10.1080/1047840X.2024.2366813' target="_blank">https://doi.org/10.1080/1047840X.2024.2366813</a>
       </p>
       <div class="pub-links">
-        <a href="https://www.tandfonline.com/eprint/WBGT6BDDDDPTMZ4UXWRN/full?target=10.1080/1047840X.2024.2366813"><button>Download article as pdf (first 50 free)</button></a> or <a href="https://osf.io/m4c7f/download/"><button>Download preprint as pdf</button></a>
+        <a href="https://www.tandfonline.com/eprint/WBGT6BDDDDPTMZ4UXWRN/full?target=10.1080/1047840X.2024.2366813"><button>Download article as pdf (first 50 free)</button></a> or <a href="https://osf.io/m4c7f/download/"><button>Download postprint as pdf</button></a>
       </div>
     </div>
   </div>
@@ -319,10 +319,21 @@ author_profile: true
   <div class="pub-item no-image">
     <div class="pub-cite">
       <p>
-        5. Préau, C., Burke, M., Müller, T., <b>Rebholz, T. R.</b>, & Papenmeier, F. (2026). <i>Student adoption of an AI tutor for statistical programming: A longitudinal study</i>. PsyArXiv. <a href='https://doi.org/10.31234/osf.io/umspj_v1' target="_blank">https://doi.org/10.31234/osf.io/umspj_v1</a>
+        6. Préau, C., Burke, M., Müller, T., <b>Rebholz, T. R.</b>, & Papenmeier, F. (2026). <i>Student adoption of an AI tutor for statistical programming: A longitudinal study</i>. PsyArXiv. <a href='https://doi.org/10.31234/osf.io/umspj_v1' target="_blank">https://doi.org/10.31234/osf.io/umspj_v1</a>
       </p>
       <div class="pub-links">
         <a href="https://osf.io/umspj/download/"><button>Download preprint as pdf</button></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="pub-item no-image">
+    <div class="pub-cite">
+      <p>
+        5. <b>Rebholz, T. R.</b>*, Hennig, M.*, & Hütter, M. (2026). <i>Beyond Asymmetric Moral Conformity – Deontological and Consequentialist Majorities Influence Moral Dilemma Judgments</i>. PsyArXiv. <a href='https://doi.org/10.31234/gszch' target="_blank">https://doi.org/10.31234/gszch</a> [*These authors contributed equally to this work]
+      </p>
+      <div class="pub-links">
+        <a href="https://www.psyarxiv.org/files/68757271d527e76ad631a90829a7161b51b773edda71eff0e5890463f25cecde/Rebholz_et_al(2026)-asymmetric_moral_conformity_effects-PREPRINT.pdf"><button>Download preprint as pdf</button></a>
       </div>
     </div>
   </div>
