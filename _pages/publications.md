@@ -139,10 +139,10 @@ author_profile: true
   <div class="pub-item no-image">
     <div class="pub-cite">
       <p>
-        9. Röseler, L., Incerti, L., <b>Rebholz, T. R.</b>, Seida, C., & Papenmeier, F. (2025). Falsifying the insufficient adjustment model: No evidence for unidirectional adjustment from anchors. <i>Meta-Psychology</i>, <i>9</i>, MP.2024.4137. <a href='https://doi.org/10.15626/MP.2024.4137' target="_blank">https://doi.org/10.15626/MP.2024.4137</a>
+        9. Schreiner, M. R., <b>Rebholz, T. R.</b>, Quevedo Pütter, J., & Landrum, A. R. (2026). Investigating factors influencing audiences’ integration of scientific evidence. <i>Journal of Experimental Psychology: Applied</i>, <i>32</i>(2), 292–305. <a href='https://doi.org/10.1037/xap0000552' target="_blank">https://doi.org/10.1037/xap0000552</a>
       </p>
       <div class="pub-links">
-        <a href="https://open.lnu.se/index.php/metapsychology/article/view/4137/4300"><button>Download article as pdf</button></a>
+        <a href="https://osf.io/hkct6/download/"><button>Download open-access postprint as pdf</button></a>
       </div>
     </div>
   </div>
@@ -150,10 +150,10 @@ author_profile: true
   <div class="pub-item no-image">
     <div class="pub-cite">
       <p>
-        8. Schreiner, M. R., <b>Rebholz, T. R.</b>, Quevedo Pütter, J., & Landrum, A. R. (2026). Investigating factors influencing audiences’ integration of scientific evidence. <i>Journal of Experimental Psychology: Applied</i>, <i>32</i>(2), 292–305. <a href='https://doi.org/10.1037/xap0000552' target="_blank">https://doi.org/10.1037/xap0000552</a>
+        8. Röseler, L., Incerti, L., <b>Rebholz, T. R.</b>, Seida, C., & Papenmeier, F. (2025). Falsifying the insufficient adjustment model: No evidence for unidirectional adjustment from anchors. <i>Meta-Psychology</i>, <i>9</i>, MP.2024.4137. <a href='https://doi.org/10.15626/MP.2024.4137' target="_blank">https://doi.org/10.15626/MP.2024.4137</a>
       </p>
       <div class="pub-links">
-        <a href="https://osf.io/hkct6/download/"><button>Download open-access postprint as pdf</button></a>
+        <a href="https://open.lnu.se/index.php/metapsychology/article/view/4137/4300"><button>Download article as pdf</button></a>
       </div>
     </div>
   </div>
